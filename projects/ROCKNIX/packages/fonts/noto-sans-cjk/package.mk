@@ -5,20 +5,20 @@ PKG_NAME="noto-sans-cjk"
 PKG_VERSION="2.004"
 PKG_LICENSE="OFL-1.1"
 PKG_SITE="https://github.com/notofonts/noto-cjk"
-PKG_URL="https://raw.githubusercontent.com/notofonts/noto-cjk/Sans${PKG_VERSION}/Sans/OTF/SimplifiedChinese/NotoSansCJKsc-Regular.otf"
-PKG_SOURCE_NAME="NotoSansCJKsc-Regular-${PKG_VERSION}.otf"
-PKG_SHA256="2c76254f6fc379fddfce0a7e84fb5385bb135d3e399294f6eeb6680d0365b74b"
+PKG_URL="https://raw.githubusercontent.com/notofonts/noto-cjk/Sans${PKG_VERSION}/Sans/OTF/Japanese/NotoSansCJKjp-Regular.otf"
+PKG_SOURCE_NAME="NotoSansCJKjp-Regular-${PKG_VERSION}.otf"
+PKG_SHA256="68a3fc98800b2a27b371f2fb79991daf3633bd89309d4ffaa6946fd587f375b5"
 PKG_DEPENDS_TARGET="toolchain"
-PKG_LONGDESC="Noto Sans CJK Simplified Chinese font"
+PKG_LONGDESC="Noto Sans CJK Japanese font"
 PKG_TOOLCHAIN="manual"
 
 unpack() {
   mkdir -p ${PKG_BUILD}
-  cp -f ${SOURCES}/${PKG_NAME}/${PKG_SOURCE_NAME} ${PKG_BUILD}/NotoSansCJKsc-Regular.otf
+  cp -f ${SOURCES}/${PKG_NAME}/${PKG_SOURCE_NAME} ${PKG_BUILD}/NotoSansCJKjp-Regular.otf
 }
 
 makeinstall_target() {
   mkdir -p ${INSTALL}/usr/share/fonts/truetype/noto-cjk
-  cp -f ${PKG_BUILD}/NotoSansCJKsc-Regular.otf \
+  cp -f ${PKG_BUILD}/NotoSansCJKjp-Regular.otf \
     ${INSTALL}/usr/share/fonts/truetype/noto-cjk/
 }
