@@ -18,9 +18,9 @@ makeinstall_target() {
     sed -i '/<include name="\(noir\|nintendont\|circuit\|outline\)"/d' ${INSTALL}/usr/share/themes/${PKG_NAME}/theme.xml
     sed -i '/<\/theme>/i\
    <variables lang="zh" ifSubset="fonts:default|custom">\
-      <fontBold>/usr/share/fonts/truetype/noto-cjk/NotoSansCJKsc-Regular.otf</fontBold>\
-      <fontRegular>/usr/share/fonts/truetype/noto-cjk/NotoSansCJKsc-Regular.otf</fontRegular>\
-      <fontLight>/usr/share/fonts/truetype/noto-cjk/NotoSansCJKsc-Regular.otf</fontLight>\
-      <fontLogo>/usr/share/fonts/truetype/noto-cjk/NotoSansCJKsc-Regular.otf</fontLogo>\
+      <fontBold>/usr/share/fonts/truetype/noto-cjk/NotoSansCJKjp-Regular.otf</fontBold>\
+      <fontRegular>/usr/share/fonts/truetype/noto-cjk/NotoSansCJKjp-Regular.otf</fontRegular>\
+      <fontLight>/usr/share/fonts/truetype/noto-cjk/NotoSansCJKjp-Regular.otf</fontLight>\
+      <fontLogo>/usr/share/fonts/truetype/noto-cjk/NotoSansCJKjp-Regular.otf</fontLogo>\
    </variables>' ${INSTALL}/usr/share/themes/${PKG_NAME}/fonts.xml
 }

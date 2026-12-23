@@ -55,7 +55,7 @@ makeinstall_target() {
   mkdir -p ${INSTALL}/usr/config/emulationstation/resources
     cp -a ${PKG_BUILD}/resources/* ${INSTALL}/usr/config/emulationstation/resources
     rm -f ${INSTALL}/usr/config/emulationstation/resources/DroidSansFallbackFull.ttf
-    ln -sf /usr/share/fonts/truetype/noto-cjk/NotoSansCJKsc-Regular.otf \
+    ln -sf /usr/share/fonts/truetype/noto-cjk/NotoSansCJKjp-Regular.otf \
       ${INSTALL}/usr/config/emulationstation/resources/DroidSansFallbackFull.ttf
 
   mkdir -p ${INSTALL}/usr/bin

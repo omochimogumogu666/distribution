@@ -21,4 +21,6 @@ makeinstall_target() {
   mkdir -p ${INSTALL}/usr/share/fonts/truetype/noto-cjk
   cp -f ${PKG_BUILD}/NotoSansCJKjp-Regular.otf \
     ${INSTALL}/usr/share/fonts/truetype/noto-cjk/
+  ln -sf NotoSansCJKjp-Regular.otf \
+    ${INSTALL}/usr/share/fonts/truetype/noto-cjk/NotoSansCJKsc-Regular.otf
 }
