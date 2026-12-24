@@ -14,12 +14,14 @@ PKG_NAME="rocknix-splash"
 # only absolute M/L/H/V/Z/C), so every rect would have rendered as
 # nothing. The fixed header uses absolute H/V only. NOTE: no real build has run yet -- the first
 # GitHub Actions build is still the verification step for this wiring.
+# Re-pinned 2026-12-24 to the finer-grid logo commit (GRID_W 220,
+# 399 entries); PKG_SHA256 measured from that commit's GitHub archive.
 # Upstream values were:
 # PKG_VERSION="9d295bcb74be2282e32c6b614efbea6036974ba8"
 # PKG_SHA256="ffa718a9bbcbf69857b91acf854abaf4cc00a7802f61d531341517546c26e635"
 # PKG_URL="https://github.com/ROCKNIX/${PKG_NAME}/archive/${PKG_VERSION}.tar.gz"
-PKG_VERSION="dd0a3dbbf6f19d5ee262ff0a56957377a04d9d25"
-PKG_SHA256="6ad11f6c9e6d637a582946ce7412e973fc1a03e7b14af48afdaa2dc1d5c62811"
+PKG_VERSION="0a6273e3d29704957dbeaf2d8bf2339130a69ed2"
+PKG_SHA256="dd1af12919fda4b57236f496c6158c1e3fd70b571f318509095478f6d9800482"
 PKG_URL="https://github.com/omochimogumogu666/${PKG_NAME}/archive/${PKG_VERSION}.tar.gz"
 
 PKG_LICENSE="GPL"
