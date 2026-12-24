@@ -99,6 +99,9 @@ fi
 # modules packages
 [ "${MODULES_PKG}" = "yes" ] && PKG_DEPENDS_TARGET+=" modules"
 
+# SunnyOS original tools
+[ "${SUNNYOS_TOOLS}" = "yes" ] && PKG_DEPENDS_TARGET+=" sunnyos-tools"
+
 # KWin session
 [ "${WINDOWMANAGER}" = "kwin-env" ] && [ "${KWIN_SESSION}" = "yes" ] && PKG_DEPENDS_TARGET+=" rocknix-kwin-session"
 

@@ -119,6 +119,9 @@
 # Build modules packages
   MODULES_PKG="${MODULES_PKG:-yes}"
 
+# Build SunnyOS original tools
+  SUNNYOS_TOOLS="${SUNNYOS_TOOLS:-yes}"
+
 # Build the KWin session
   KWIN_SESSION="${KWIN_SESSION:-yes}"
 

@@ -1,0 +1,22 @@
+#!/bin/sh
+# SunnyOS: optional boot-time save backup.
+# Package autostart/ files are copied to /usr/lib/autostart/common by
+# scripts/install and run by /usr/bin/autostart before the UI starts.
+#
+# Opt-in only: does nothing unless the flag file exists, so a stock
+# boot is never slowed down. Enable on the device with:
+#   mkdir -p /storage/.config/sunnyos && touch /storage/.config/sunnyos/autobackup
+# Runs at most once per calendar day. Output goes to the boot log via
+# the autostart runner and to /var/log/sunnyos-autobackup.log.
+
+FLAG="/storage/.config/sunnyos/autobackup"
+BACKUP_ROOT="/storage/roms/backup/sunnyos"
+TODAY="$(date +%Y%m%d)"
+
+[ -f "${FLAG}" ] || exit 0
+[ -x /usr/bin/sunnyos-save-backup ] || exit 0
+
+# Already backed up today?
+ls -d "${BACKUP_ROOT}/${TODAY}-"* >/dev/null 2>&1 && exit 0
+
+/usr/bin/sunnyos-save-backup >>/var/log/sunnyos-autobackup.log 2>&1
